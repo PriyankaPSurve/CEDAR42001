@@ -1,0 +1,27 @@
+# Assurance sensitivity rule manifest (R8).
+# Scores are integers in [0,4]; all specs applied to Stage-A Conformity rows.
+dimensions:
+  baseline_triad: [Monitoring, Improvement, Cross-layer Integration]
+  all_five: [Traceability, Operationalization, Monitoring, Improvement, Cross-layer Integration]
+specifications:
+  S0_baseline:
+    dimensions: baseline_triad
+    aggregation: mean
+    threshold: 2.50
+  S1_lower_threshold:
+    dimensions: baseline_triad
+    aggregation: mean
+    threshold: 2.25
+  S2_higher_threshold:
+    dimensions: baseline_triad
+    aggregation: mean
+    threshold: 2.75
+  S3_floor_constrained:
+    dimensions: baseline_triad
+    aggregation: mean
+    threshold: 2.50
+    floor: 2          # additionally require min(dimensions) >= floor
+  S4_five_dimension_mean:
+    dimensions: all_five
+    aggregation: mean
+    threshold: 2.50

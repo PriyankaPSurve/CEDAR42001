@@ -1,0 +1,31 @@
+Question ID,Clause,Subclause,Audit Question,IRDMO,IRDMO Description
+Q1,4,4.1,How has the organization determined external and internal issues relevant to its purpose and the intended results of the AIMS?,Initial,Issues are identified informally or only after events occur.
+Q1,4,4.1,How has the organization determined external and internal issues relevant to its purpose and the intended results of the AIMS?,Repeatable,Some issues are repeatedly captured but coverage and evidence vary.
+Q1,4,4.1,How has the organization determined external and internal issues relevant to its purpose and the intended results of the AIMS?,Defined,A documented method defines how relevant issues are identified and reviewed.
+Q1,4,4.1,How has the organization determined external and internal issues relevant to its purpose and the intended results of the AIMS?,Managed,Issues are monitored with evidence of review ownership and updates.
+Q1,4,4.1,How has the organization determined external and internal issues relevant to its purpose and the intended results of the AIMS?,Optimized,Issue analysis is improved using incidents audits deployment changes and AI-CPS feedback.
+Q2,4,4.1,What considerations led to selecting these factors as relevant to the AIMS?,Initial,Selection rationale is ad hoc or undocumented.
+Q2,4,4.1,What considerations led to selecting these factors as relevant to the AIMS?,Repeatable,Common considerations are reused but not consistently justified.
+Q2,4,4.1,What considerations led to selecting these factors as relevant to the AIMS?,Defined,Selection criteria and rationale are documented and applied consistently.
+Q2,4,4.1,What considerations led to selecting these factors as relevant to the AIMS?,Managed,Rationale is reviewed against operational evidence risks and stakeholder changes.
+Q2,4,4.1,What considerations led to selecting these factors as relevant to the AIMS?,Optimized,Selection criteria are refined using trend analysis assurance findings and deployment learning.
+Q3,4,4.1,How does the intended purpose of each AI system influence governance decisions?,Initial,Purpose is described informally and weakly linked to governance.
+Q3,4,4.1,How does the intended purpose of each AI system influence governance decisions?,Repeatable,Purpose is considered in repeated governance discussions but evidence is inconsistent.
+Q3,4,4.1,How does the intended purpose of each AI system influence governance decisions?,Defined,Purpose statements are documented and mapped to governance decisions.
+Q3,4,4.1,How does the intended purpose of each AI system influence governance decisions?,Managed,Purpose-governance links are monitored through reviews metrics or approval evidence.
+Q3,4,4.1,How does the intended purpose of each AI system influence governance decisions?,Optimized,Governance decisions are continuously improved using purpose drift incidents and operational feedback.
+Q4,4,4.2,Who are the interested parties and how were they identified?,Initial,Interested parties are identified informally or incompletely.
+Q4,4,4.2,Who are the interested parties and how were they identified?,Repeatable,A repeated list exists but identification criteria and evidence are inconsistent.
+Q4,4,4.2,Who are the interested parties and how were they identified?,Defined,Interested parties and identification methods are documented and assigned.
+Q4,4,4.2,Who are the interested parties and how were they identified?,Managed,Stakeholder lists and requirements are reviewed and updated using operational triggers.
+Q4,4,4.2,Who are the interested parties and how were they identified?,Optimized,Stakeholder analysis is improved using audit feedback incidents and system changes.
+Q5,4,4.2,What requirements do these parties impose and how are they captured?,Initial,Requirements are captured ad hoc or in fragmented records.
+Q5,4,4.2,What requirements do these parties impose and how are they captured?,Repeatable,Some requirements are repeatedly captured but traceability is inconsistent.
+Q5,4,4.2,What requirements do these parties impose and how are they captured?,Defined,Requirements are documented in a standard register with ownership and sources.
+Q5,4,4.2,What requirements do these parties impose and how are they captured?,Managed,Requirements are monitored for changes review status and implementation evidence.
+Q5,4,4.2,What requirements do these parties impose and how are they captured?,Optimized,Requirement capture is improved using feedback loops incidents audits and deployment changes.
+Q6,4,4.3,How was the scope of the AIMS determined?,Initial,Scope is informal unclear or not evidenced.
+Q6,4,4.3,How was the scope of the AIMS determined?,Repeatable,A scope statement exists but is inconsistently justified or maintained.
+Q6,4,4.3,How was the scope of the AIMS determined?,Defined,Scope is documented with boundaries interfaces exclusions and responsibilities.
+Q6,4,4.3,How was the scope of the AIMS determined?,Managed,Scope is reviewed using operational evidence risk changes and AI-CPS layer coverage.
+Q6,4,4.3,How was the scope of the AIMS determined?,Optimized,Scope management is continuously improved using assurance findings incidents and deployment learning.

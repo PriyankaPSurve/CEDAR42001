@@ -1,0 +1,144 @@
+Question ID,Finding,CPS Layer,Traceability Score,Operationalization Score,Monitoring Score,Improvement Score,Cross-layer Integration Score,three_dim_mean,three_dim_min,five_dim_mean,S0_baseline_mean_2.50,S1_lower_threshold_2.25,S2_higher_threshold_2.75,S3_floor_constrained,S4_five_dimension_mean_2.50,mean_masked,threshold_sensitive
+Q2,Conformity,G - Governance / AIMS layer,2,1,0,1,1,0.6667,0,1.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q3,Conformity,G - Governance / AIMS layer,1,3,2,3,1,2.0,1,2.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q4,Conformity,G - Governance / AIMS layer,4,4,1,3,0,1.3333,0,2.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q5,Conformity,G - Governance / AIMS layer,4,4,2,3,1,2.0,1,2.8,Below High,Below High,Below High,Below High,High,False,False
+Q6,Conformity,G - Governance / AIMS layer,0,2,1,1,0,0.6667,0,0.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q7,Conformity,G - Governance / AIMS layer,1,3,0,1,0,0.3333,0,1.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q8,Conformity,G - Governance / AIMS layer,2,4,2,3,2,2.3333,2,2.6,Below High,High,Below High,Below High,High,False,True
+Q9,Conformity,G - Governance / AIMS layer,4,3,4,4,3,3.6667,3,3.6,High,High,High,High,High,False,False
+Q11,Conformity,G - Governance / AIMS layer,4,2,3,3,3,3.0,3,3.0,High,High,High,High,High,False,False
+Q12,Conformity,G - Governance / AIMS layer,2,3,0,3,0,1.0,0,1.6,Below High,Below High,Below High,Below High,Below High,False,False
+Q13,Conformity,G - Governance / AIMS layer,4,1,0,1,0,0.3333,0,1.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q14,Conformity,G - Governance / AIMS layer,4,3,3,4,3,3.3333,3,3.4,High,High,High,High,High,False,False
+Q15,Conformity,G - Governance / AIMS layer,3,2,1,4,0,1.6667,0,2.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q16,Conformity,G - Governance / AIMS layer,2,4,2,4,2,2.6667,2,2.8,High,High,Below High,High,High,False,True
+Q17,Conformity,G - Governance / AIMS layer,1,3,2,3,1,2.0,1,2.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q18,Conformity,G - Governance / AIMS layer,4,4,3,3,3,3.0,3,3.4,High,High,High,High,High,False,False
+Q19,Conformity,G - Governance / AIMS layer,1,1,1,1,1,1.0,1,1.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q20,Conformity,G - Governance / AIMS layer,4,2,1,2,2,1.6667,1,2.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q21,Conformity,G - Governance / AIMS layer,3,3,0,0,0,0.0,0,1.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q22,Conformity,G - Governance / AIMS layer,3,3,0,3,0,1.0,0,1.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q23,Conformity,G - Governance / AIMS layer,4,4,4,4,4,4.0,4,4.0,High,High,High,High,High,False,False
+Q24,Conformity,G - Governance / AIMS layer,2,2,2,2,0,1.3333,0,1.6,Below High,Below High,Below High,Below High,Below High,False,False
+Q25,Conformity,G - Governance / AIMS layer,4,3,4,4,4,4.0,4,3.8,High,High,High,High,High,False,False
+Q26,Conformity,G - Governance / AIMS layer,4,2,1,2,0,1.0,0,1.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q28,Conformity,G - Governance / AIMS layer,1,2,1,2,1,1.3333,1,1.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q29,Conformity,G - Governance / AIMS layer,3,3,2,2,2,2.0,2,2.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q30,Conformity,G - Governance / AIMS layer,2,2,2,1,1,1.3333,1,1.6,Below High,Below High,Below High,Below High,Below High,False,False
+Q31,Conformity,G - Governance / AIMS layer,3,4,2,4,2,2.6667,2,3.0,High,High,Below High,High,High,False,True
+Q33,Conformity,G - Governance / AIMS layer,4,3,4,2,4,3.3333,2,3.4,High,High,High,High,High,False,False
+Q34,Conformity,G - Governance / AIMS layer,2,0,0,1,0,0.3333,0,0.6,Below High,Below High,Below High,Below High,Below High,False,False
+Q35,Conformity,G - Governance / AIMS layer,1,0,0,2,1,1.0,0,0.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q36,Conformity,G - Governance / AIMS layer,4,2,3,3,2,2.6667,2,2.8,High,High,Below High,High,High,False,True
+Q37,Conformity,G - Governance / AIMS layer,2,4,3,3,1,2.3333,1,2.6,Below High,High,Below High,Below High,High,False,True
+Q38,Conformity,G - Governance / AIMS layer,4,4,4,4,4,4.0,4,4.0,High,High,High,High,High,False,False
+Q39,Conformity,G - Governance / AIMS layer,4,3,4,2,3,3.0,2,3.2,High,High,High,High,High,False,False
+Q40,Conformity,G - Governance / AIMS layer,2,0,0,0,0,0.0,0,0.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q41,Conformity,G - Governance / AIMS layer,4,4,2,4,1,2.3333,1,3.0,Below High,High,Below High,Below High,High,False,True
+Q42,Conformity,G - Governance / AIMS layer,0,1,1,0,0,0.3333,0,0.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q43,Conformity,G - Governance / AIMS layer,3,2,2,1,1,1.3333,1,1.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q44,Conformity,G - Governance / AIMS layer,2,2,0,0,0,0.0,0,0.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q46,Conformity,G - Governance / AIMS layer,2,2,0,1,0,0.3333,0,1.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q47,Conformity,G - Governance / AIMS layer,2,4,2,3,3,2.6667,2,2.8,High,High,Below High,High,High,False,True
+Q48,Conformity,G - Governance / AIMS layer,3,2,0,1,1,0.6667,0,1.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q49,Conformity,G - Governance / AIMS layer,3,0,0,3,0,1.0,0,1.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q50,Conformity,G - Governance / AIMS layer,4,4,3,3,3,3.0,3,3.4,High,High,High,High,High,False,False
+Q51,Conformity,G - Governance / AIMS layer,4,3,1,3,1,1.6667,1,2.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q52,Conformity,G - Governance / AIMS layer,3,2,2,2,0,1.3333,0,1.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q53,Conformity,G - Governance / AIMS layer,3,4,3,3,2,2.6667,2,3.0,High,High,Below High,High,High,False,True
+Q54,Conformity,G - Governance / AIMS layer,2,3,2,2,0,1.3333,0,1.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q55,Conformity,G - Governance / AIMS layer,3,2,1,2,2,1.6667,1,2.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q56,Conformity,G - Governance / AIMS layer,4,4,3,4,4,3.6667,3,3.8,High,High,High,High,High,False,False
+Q57,Conformity,G - Governance / AIMS layer,3,2,2,3,1,2.0,1,2.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q59,Conformity,G - Governance / AIMS layer,3,4,4,3,3,3.3333,3,3.4,High,High,High,High,High,False,False
+Q60,Conformity,G - Governance / AIMS layer,4,1,2,3,0,1.6667,0,2.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q61,Conformity,G - Governance / AIMS layer,2,0,1,2,1,1.3333,1,1.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q63,Conformity,G - Governance / AIMS layer,2,3,1,3,1,1.6667,1,2.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q64,Conformity,G - Governance / AIMS layer,4,4,2,4,4,3.3333,2,3.6,High,High,High,High,High,False,False
+Q65,Conformity,G - Governance / AIMS layer,4,4,2,4,2,2.6667,2,3.2,High,High,Below High,High,High,False,True
+Q66,Conformity,G - Governance / AIMS layer,3,4,4,4,1,3.0,1,3.2,High,High,High,Below High,High,True,False
+Q67,Conformity,G - Governance / AIMS layer,0,0,0,1,0,0.3333,0,0.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q69,Conformity,G - Governance / AIMS layer,2,2,0,2,3,1.6667,0,1.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q70,Conformity,G - Governance / AIMS layer,1,2,2,1,0,1.0,0,1.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q71,Conformity,G - Governance / AIMS layer,1,1,2,3,0,1.6667,0,1.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q72,Conformity,G - Governance / AIMS layer,3,4,3,3,1,2.3333,1,2.8,Below High,High,Below High,Below High,High,False,True
+Q73,Conformity,G - Governance / AIMS layer,4,4,2,4,4,3.3333,2,3.6,High,High,High,High,High,False,False
+Q74,Conformity,L6 - Application and mission logic,4,4,1,2,2,1.6667,1,2.6,Below High,Below High,Below High,Below High,High,False,False
+Q75,Conformity,G - Governance / AIMS layer,4,0,3,3,1,2.3333,1,2.2,Below High,High,Below High,Below High,Below High,False,True
+Q76,Conformity,G - Governance / AIMS layer,1,1,1,1,1,1.0,1,1.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q77,Conformity,G - Governance / AIMS layer,4,3,2,3,2,2.3333,2,2.8,Below High,High,Below High,Below High,High,False,True
+Q79,Conformity,L7 - Human oversight and interaction,4,3,2,2,3,2.3333,2,2.8,Below High,High,Below High,Below High,High,False,True
+Q80,Conformity,L7 - Human oversight and interaction,1,1,0,0,0,0.0,0,0.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q81,Conformity,G - Governance / AIMS layer,3,4,1,3,1,1.6667,1,2.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q82,Conformity,G - Governance / AIMS layer,4,3,2,4,4,3.3333,2,3.4,High,High,High,High,High,False,False
+Q84,Conformity,L7 - Human oversight and interaction,4,4,4,2,3,3.0,2,3.4,High,High,High,High,High,False,False
+Q85,Conformity,L7 - Human oversight and interaction,2,2,0,0,0,0.0,0,0.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q86,Conformity,G - Governance / AIMS layer,3,4,2,4,2,2.6667,2,3.0,High,High,Below High,High,High,False,True
+Q87,Conformity,G - Governance / AIMS layer,4,4,4,3,4,3.6667,3,3.8,High,High,High,High,High,False,False
+Q88,Conformity,G - Governance / AIMS layer,3,2,3,2,2,2.3333,2,2.4,Below High,High,Below High,Below High,Below High,False,True
+Q89,Conformity,G - Governance / AIMS layer,3,3,2,3,3,2.6667,2,2.8,High,High,Below High,High,High,False,True
+Q90,Conformity,G - Governance / AIMS layer,4,4,1,4,4,3.0,1,3.4,High,High,High,Below High,High,True,False
+Q91,Conformity,G - Governance / AIMS layer,4,3,2,4,2,2.6667,2,3.0,High,High,Below High,High,High,False,True
+Q92,Conformity,G - Governance / AIMS layer,4,2,3,2,2,2.3333,2,2.6,Below High,High,Below High,Below High,High,False,True
+Q93,Conformity,G - Governance / AIMS layer,3,4,3,2,2,2.3333,2,2.8,Below High,High,Below High,Below High,High,False,True
+Q94,Conformity,G - Governance / AIMS layer,1,1,1,2,2,1.6667,1,1.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q95,Conformity,G - Governance / AIMS layer,3,2,0,1,1,0.6667,0,1.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q96,Conformity,G - Governance / AIMS layer,4,2,2,3,2,2.3333,2,2.6,Below High,High,Below High,Below High,High,False,True
+Q97,Conformity,G - Governance / AIMS layer,2,1,0,2,0,0.6667,0,1.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q98,Conformity,G - Governance / AIMS layer,2,3,1,3,0,1.3333,0,1.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q99,Conformity,L4 - Middleware and communication,4,4,2,3,1,2.0,1,2.8,Below High,Below High,Below High,Below High,High,False,False
+Q100,Conformity,G - Governance / AIMS layer,1,3,2,3,1,2.0,1,2.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q101,Conformity,G - Governance / AIMS layer,3,3,1,2,2,1.6667,1,2.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q102,Conformity,L3 - Data processing and state estimation,2,2,0,4,0,1.3333,0,1.6,Below High,Below High,Below High,Below High,Below High,False,False
+Q103,Conformity,G - Governance / AIMS layer,1,2,0,3,0,1.0,0,1.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q104,Conformity,L6 - Application and mission logic,4,1,4,3,2,3.0,2,2.8,High,High,High,High,High,False,False
+Q105,Conformity,L6 - Application and mission logic,4,4,1,2,2,1.6667,1,2.6,Below High,Below High,Below High,Below High,High,False,False
+Q106,Conformity,L6 - Application and mission logic,2,2,1,1,1,1.0,1,1.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q107,Conformity,L1 - Physical process and actuation,0,1,0,0,0,0.0,0,0.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q108,Conformity,L5 - AI decision-making and control,2,3,1,1,1,1.0,1,1.6,Below High,Below High,Below High,Below High,Below High,False,False
+Q109,Conformity,L5 - AI decision-making and control,2,2,3,2,1,2.0,1,2.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q110,Conformity,L1 - Physical process and actuation,3,3,4,2,3,3.0,2,3.0,High,High,High,High,High,False,False
+Q111,Conformity,L1 - Physical process and actuation,2,3,2,2,2,2.0,2,2.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q112,Conformity,L4 - Middleware and communication,2,1,2,3,1,2.0,1,1.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q113,Conformity,L1 - Physical process and actuation,3,3,1,4,3,2.6667,1,2.8,High,High,Below High,Below High,High,True,True
+Q115,Conformity,G - Governance / AIMS layer,4,4,3,4,4,3.6667,3,3.8,High,High,High,High,High,False,False
+Q116,Conformity,L2 - Sensing and perception,3,1,0,0,0,0.0,0,0.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q117,Conformity,G - Governance / AIMS layer,2,3,1,2,1,1.3333,1,1.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q118,Conformity,L3 - Data processing and state estimation,3,3,3,3,2,2.6667,2,2.8,High,High,Below High,High,High,False,True
+Q120,Conformity,L5 - AI decision-making and control,4,4,4,4,2,3.3333,2,3.6,High,High,High,High,High,False,False
+Q121,Conformity,G - Governance / AIMS layer,4,3,3,3,3,3.0,3,3.2,High,High,High,High,High,False,False
+Q122,Conformity,L5 - AI decision-making and control,3,4,1,3,1,1.6667,1,2.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q123,Conformity,L3 - Data processing and state estimation,2,4,3,3,2,2.6667,2,2.8,High,High,Below High,High,High,False,True
+Q124,Conformity,L2 - Sensing and perception,1,1,0,1,0,0.3333,0,0.6,Below High,Below High,Below High,Below High,Below High,False,False
+Q125,Conformity,G - Governance / AIMS layer,2,3,2,1,2,1.6667,1,2.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q126,Conformity,L2 - Sensing and perception,2,4,1,4,1,2.0,1,2.4,Below High,Below High,Below High,Below High,Below High,False,False
+Q127,Conformity,G - Governance / AIMS layer,2,4,3,4,2,3.0,2,3.0,High,High,High,High,High,False,False
+Q128,Conformity,L5 - AI decision-making and control,4,3,1,3,3,2.3333,1,2.8,Below High,High,Below High,Below High,High,False,True
+Q129,Conformity,L5 - AI decision-making and control,4,4,4,4,2,3.3333,2,3.6,High,High,High,High,High,False,False
+Q130,Conformity,G - Governance / AIMS layer,4,4,4,3,3,3.3333,3,3.6,High,High,High,High,High,False,False
+Q131,Conformity,G - Governance / AIMS layer,4,4,2,2,2,2.0,2,2.8,Below High,Below High,Below High,Below High,High,False,False
+Q133,Conformity,G - Governance / AIMS layer,4,4,4,4,4,4.0,4,4.0,High,High,High,High,High,False,False
+Q135,Conformity,G - Governance / AIMS layer,4,4,4,3,3,3.3333,3,3.6,High,High,High,High,High,False,False
+Q136,Conformity,G - Governance / AIMS layer,4,3,1,2,1,1.3333,1,2.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q137,Conformity,G - Governance / AIMS layer,2,1,1,3,1,1.6667,1,1.6,Below High,Below High,Below High,Below High,Below High,False,False
+Q138,Conformity,G - Governance / AIMS layer,4,4,3,2,2,2.3333,2,3.0,Below High,High,Below High,Below High,High,False,True
+Q139,Conformity,G - Governance / AIMS layer,4,3,2,3,3,2.6667,2,3.0,High,High,Below High,High,High,False,True
+Q140,Conformity,G - Governance / AIMS layer,2,3,2,4,2,2.6667,2,2.6,High,High,Below High,High,High,False,True
+Q142,Conformity,G - Governance / AIMS layer,2,1,0,1,1,0.6667,0,1.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q143,Conformity,G - Governance / AIMS layer,2,3,3,3,1,2.3333,1,2.4,Below High,High,Below High,Below High,Below High,False,True
+Q144,Conformity,G - Governance / AIMS layer,4,4,3,4,1,2.6667,1,3.2,High,High,Below High,Below High,High,True,True
+Q145,Conformity,G - Governance / AIMS layer,3,4,1,4,1,2.0,1,2.6,Below High,Below High,Below High,Below High,High,False,False
+Q146,Conformity,G - Governance / AIMS layer,2,2,1,2,2,1.6667,1,1.8,Below High,Below High,Below High,Below High,Below High,False,False
+Q147,Conformity,G - Governance / AIMS layer,0,0,0,1,0,0.3333,0,0.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q148,Conformity,G - Governance / AIMS layer,4,4,4,4,4,4.0,4,4.0,High,High,High,High,High,False,False
+Q150,Conformity,L5 - AI decision-making and control,2,1,1,1,0,0.6667,0,1.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q151,Conformity,G - Governance / AIMS layer,3,3,3,4,1,2.6667,1,2.8,High,High,Below High,Below High,High,True,True
+Q152,Conformity,G - Governance / AIMS layer,3,3,3,4,3,3.3333,3,3.2,High,High,High,High,High,False,False
+Q153,Conformity,G - Governance / AIMS layer,3,3,2,1,2,1.6667,1,2.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q154,Conformity,G - Governance / AIMS layer,3,2,2,2,1,1.6667,1,2.0,Below High,Below High,Below High,Below High,Below High,False,False
+Q155,Conformity,G - Governance / AIMS layer,3,4,1,4,4,3.0,1,3.2,High,High,High,Below High,High,True,False
+Q156,Conformity,G - Governance / AIMS layer,1,3,1,1,2,1.3333,1,1.6,Below High,Below High,Below High,Below High,Below High,False,False
+Q157,Conformity,G - Governance / AIMS layer,0,2,1,2,1,1.3333,1,1.2,Below High,Below High,Below High,Below High,Below High,False,False
+Q158,Conformity,G - Governance / AIMS layer,4,4,2,4,2,2.6667,2,3.2,High,High,Below High,High,High,False,True
+Q159,Conformity,G - Governance / AIMS layer,3,2,2,2,2,2.0,2,2.2,Below High,Below High,Below High,Below High,Below High,False,False
